@@ -1,0 +1,13 @@
+{
+  "updatedAt": "2025-11-26T12:59:52.775Z",
+  "createdAt": "2025-11-26T12:57:58.828Z",
+  "id": "ZswqdxpiS0EiOFjR",
+  "name": "Supabase Cloud Mperfumes",
+  "data": {
+    "host": "https://jrjwjvpxnkloeyerqnau.supabase.co",
+    "serviceRole": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpyandqdnB4bmtsb2V5ZXJxbmF1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjQxMjgzNjIsImV4cCI6MjA3OTcwNDM2Mn0.0omyb21aMon95yphyh7wZSttO8RuZdM1zDCDfDrmFbk"
+  },
+  "type": "supabaseApi",
+  "isManaged": false,
+  "isGlobal": false
+}

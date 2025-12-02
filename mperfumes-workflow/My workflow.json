@@ -1,0 +1,52 @@
+{
+  "updatedAt": "2025-12-02T02:50:23.000Z",
+  "createdAt": "2025-11-25T14:26:13.823Z",
+  "id": "7melGyqMlpcqhzus",
+  "name": "My workflow",
+  "description": null,
+  "active": false,
+  "isArchived": true,
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "fa015612-6ec0-4480-824a-9e82aa1b367b",
+      "name": "When clicking ‘Execute workflow’"
+    }
+  ],
+  "connections": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "staticData": null,
+  "meta": null,
+  "pinData": {},
+  "versionId": "fb1bcb18-48b4-40e8-b224-3b369c5d0695",
+  "activeVersionId": null,
+  "versionCounter": 2,
+  "triggerCount": 0,
+  "tags": [],
+  "shared": [
+    {
+      "updatedAt": "2025-11-25T14:26:13.828Z",
+      "createdAt": "2025-11-25T14:26:13.828Z",
+      "role": "workflow:owner",
+      "workflowId": "7melGyqMlpcqhzus",
+      "projectId": "mtmM5VQFmFnYEnpK",
+      "project": {
+        "updatedAt": "2025-11-25T14:23:40.695Z",
+        "createdAt": "2025-11-25T14:17:34.366Z",
+        "id": "mtmM5VQFmFnYEnpK",
+        "name": "Marcelo Augusto Martinez <contato@my4.com.br>",
+        "type": "personal",
+        "icon": null,
+        "description": null
+      }
+    }
+  ]
+}
